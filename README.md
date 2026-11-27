@@ -636,49 +636,9 @@ Remover containers e rede:
 docker compose down
 ```
 
-## 18. Publicação no GitHub
+rquivo `.env` deve permanecer fora do repositório.
 
-Para publicar o projeto, foi utilizado o Git.
-
-Inicialização do repositório:
-
-```bash
-git init
-```
-
-Adicionar os arquivos:
-
-```bash
-git add .
-```
-
-Criar o commit:
-
-```bash
-git commit -m "Trabalho RASI - Docker e Docker Compose"
-```
-
-Definir a branch principal:
-
-```bash
-git branch -M main
-```
-
-Adicionar o repositório remoto:
-
-```bash
-git remote add origin https://github.com/SEU_USUARIO/trabalho-rasi-docker.git
-```
-
-Enviar os arquivos:
-
-```bash
-git push -u origin main
-```
-
-O arquivo `.env` deve permanecer fora do repositório.
-
-## 19. Conclusão
+## 18. Conclusão
 
 O desenvolvimento deste projeto permitiu compreender a utilização do Docker e Docker Compose na criação e administração de ambientes baseados em containers.
 
@@ -690,7 +650,7 @@ O projeto demonstra uma estrutura básica de aplicação web containerizada, per
 
 ---
 
-## 20. Autores
+## 19. Autores
 
 **Mateus Felippe e Marco Aurélio**
 
